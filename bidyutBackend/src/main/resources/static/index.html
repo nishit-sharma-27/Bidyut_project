@@ -539,8 +539,8 @@
              const queryString = buildQueryString();
 
              // 👇 THIS IS THE NEW LIVE BACKEND CONNECTION 👇
-             const response = await fetch('http://localhost:8081/api/products?' + queryString).then(res => res.json());
-
+             // const response = await fetch('http://localhost:8081/api/products?' + queryString).then(res => res.json());
+const response = await fetch('http://54.79.36.210:8081/api/products?' + queryString).then(res => res.json());
              renderOptimized(response.products || []);
          } catch (error) {
              console.error(error);
